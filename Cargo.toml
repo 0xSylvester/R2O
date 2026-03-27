@@ -1,0 +1,12 @@
+[package]
+name = "r2o"
+version = "0.1.0"
+edition = "2024"
+author = ["0xSylvester"]
+description = "A versatile CLI tool for generating random numbers, shuffling lists, and picking hex colors."
+keywords = ["cli", "random", "utility"]
+
+[dependencies]
+clap = { version = "4.6.0", features = ["derive"] }
+rand = "0.10.0"
+notify-rust = "4.12.0"
